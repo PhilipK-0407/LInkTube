@@ -1,0 +1,294 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #0b1020;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+.container {
+    width: 90%;
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+header {
+    padding: 55px 0 45px;
+}
+
+header h1 {
+    font-size: 38px;
+    letter-spacing: 2px;
+}
+
+header h1 span {
+    color: #9275ff;
+}
+
+header p {
+    color: #8992aa;
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+section {
+    background: #151c30;
+    border: 1px solid #27314b;
+    border-radius: 18px;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+.section-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.section-title h2,
+.add-section h2 {
+    font-size: 20px;
+}
+
+#linkCount {
+    color: #9275ff;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* 검색창과 카테고리 */
+#searchInput,
+#categoryFilter,
+#siteCategory,
+.input-area input {
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid #35415f;
+    background: #0e1629;
+    color: white;
+    outline: none;
+    font-size: 14px;
+}
+
+#searchInput {
+    margin-bottom: 12px;
+}
+
+#categoryFilter {
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+#searchInput:focus,
+#categoryFilter:focus,
+#siteCategory:focus,
+.input-area input:focus {
+    border-color: #9275ff;
+}
+
+/* 링크 목록 */
+#linkList {
+    list-style: none;
+}
+
+#linkList li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #1d2740;
+    border: 1px solid #2c3856;
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 10px;
+    gap: 12px;
+}
+
+#linkList li:last-child {
+    margin-bottom: 0;
+}
+
+/* 사이트 정보 */
+.link-info {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    flex: 1;
+    min-width: 0;
+}
+
+/* 사이트 로고 영역 */
+.site-logo {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    border-radius: 10px;
+    background: #0e1629;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.site-logo img {
+    width: 26px;
+    height: 26px;
+    object-fit: contain;
+}
+
+.fallback-icon {
+    font-size: 21px;
+    display: none;
+}
+
+/* 사이트 이름과 카테고리 */
+.link-text {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+}
+
+#linkList a {
+    color: #e7e9f5;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+#linkList a:hover {
+    color: #a994ff;
+}
+
+.category-label {
+    color: #a994ff;
+    font-size: 11px;
+}
+
+/* 수정 및 삭제 버튼 */
+.button-area {
+    display: flex;
+    gap: 7px;
+    flex-shrink: 0;
+}
+
+.edit-button,
+.delete-button {
+    border: none;
+    border-radius: 7px;
+    padding: 7px 11px;
+    font-size: 12px;
+    cursor: pointer;
+    color: white;
+}
+
+.edit-button {
+    background: #6752c9;
+}
+
+.delete-button {
+    background: #d34c68;
+}
+
+.edit-button:hover {
+    background: #8069ed;
+}
+
+.delete-button:hover {
+    background: #ed607c;
+}
+
+/* 링크 추가 */
+.add-section h2 {
+    margin-bottom: 20px;
+}
+
+.input-area {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.input-area input::placeholder {
+    color: #77819b;
+}
+
+#addButton {
+    padding: 14px;
+    border: none;
+    border-radius: 9px;
+    background: #8065ed;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#addButton:hover {
+    background: #967fff;
+    transform: translateY(-2px);
+}
+
+/* 검색 결과 없음 */
+.empty-message {
+    display: block !important;
+    text-align: center;
+    color: #8992aa;
+    padding: 25px 10px !important;
+    font-size: 14px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px 0;
+    color: #69748f;
+    font-size: 12px;
+}
+
+/* 모바일 대응 */
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    #linkList li {
+        padding: 12px;
+    }
+
+    .site-logo {
+        width: 34px;
+        height: 34px;
+    }
+
+    .site-logo img {
+        width: 23px;
+        height: 23px;
+    }
+
+    .link-info {
+        gap: 9px;
+    }
+
+    #linkList a {
+        font-size: 13px;
+    }
+
+    .edit-button,
+    .delete-button {
+        padding: 6px 8px;
+    }
+}

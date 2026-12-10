@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LINK TUBE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>LINK <span>TUBE</span></h1>
+            <p>Made by JWP company</p>
+        </header>
+
+        <main>
+
+            <section class="link-section">
+
+                <div class="section-title">
+                    <h2>My Links</h2>
+                    <span id="linkCount">0 LINKS</span>
+                </div>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="🔍 사이트 검색..."
+                >
+
+                <select id="categoryFilter">
+                    <option value="전체">모든 카테고리</option>
+                    <option value="게임">🎮 게임</option>
+                    <option value="음악">🎵 음악</option>
+                    <option value="영상">🎬 영상</option>
+                    <option value="기타">🌐 기타</option>
+                </select>
+
+                <ul id="linkList"></ul>
+
+            </section>
+
+            <section class="add-section">
+
+                <h2>새로운 링크 추가</h2>
+
+                <div class="input-area">
+
+                    <input
+                        type="text"
+                        id="siteName"
+                        placeholder="사이트 이름"
+                    >
+
+                    <input
+                        type="text"
+                        id="siteURL"
+                        placeholder="사이트 주소 (https://...)"
+                    >
+
+                    <select id="siteCategory">
+                        <option value="게임">🎮 게임</option>
+                        <option value="음악">🎵 음악</option>
+                        <option value="영상">🎬 영상</option>
+                        <option value="기타" selected>🌐 기타</option>
+                    </select>
+
+                    <button id="addButton">+ 링크 추가</button>
+
+                </div>
+
+            </section>
+
+        </main>
+
+        <footer>
+            <p>LINK TUBE © 2026 JWPsoftwear</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
